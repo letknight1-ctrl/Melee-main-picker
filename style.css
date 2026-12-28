@@ -65,3 +65,70 @@ nav li a.active {
     background-color: #e6edf3;
     color: #0d1117;
 }
+
+.roster-wrapper {
+    width: 100%;
+    max-width: 1140px;
+    background-color: #000000;
+    padding: 20px, 16px, 28px;
+    box-shadow: 0 12px 32px rgb(0, 0, 0, 0.7);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 3px;
+    background-color: #000000;
+    border: 3px solid #000000;
+    width: 100%;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    background-color: #111111;
+    transition: transform 0.15s ease, z-index 0s;
+}
+
+.card:hover {
+    outline: 3px solid #ffffff;
+    outline-offset: -3px;
+    z-index: 2;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.car:hover img {
+    transforms: scale(1.06)
+}
+
+.card h2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 6px 6px;
+    font-size: 0.95rem;
+    font-family: "Pixelify Sans", sans-serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+    pointer-events: none;
+}
+
+.roster-caption {
+    margin-top: 22px;
+    font-size: clamp(1.3rem, 3vw, 2.2rem);
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
