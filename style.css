@@ -70,6 +70,13 @@ nav li a.active {
     color: white;
 }
 
+.text {
+    color: white;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+}
+
 .roster-wrapper {
     width: 100%;
     max-width: 1140px;
