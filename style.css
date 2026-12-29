@@ -221,3 +221,44 @@ nav li a.active {
     margin: 24px auto 12px;
     border-radius: 6px;
 }
+
+.five-gods {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.five-gods h1 {
+    color: white;
+    text-align: center;
+}
+
+.five-gods p {
+    max-width: 750px;
+    line-height: 1.6;
+    color: white;
+    margin: 12px 0;
+}
+
+.five-gods img:first-of-type {
+    width: 100%;
+    max-width: 560px;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.five-gods img:nth-of-type(2) {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    margin: 24px auto 12px;
+    border-radius: 6px;
+}
