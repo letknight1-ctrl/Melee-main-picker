@@ -168,6 +168,13 @@ nav li a.active {
     box-sizing: border-box;
 }
 
+.intro h1 {
+    color: white;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+}
+
 .intro p {
     max-width: 750px;
     line-height: 1.6;
