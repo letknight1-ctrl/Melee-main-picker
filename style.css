@@ -19,6 +19,15 @@ body {
     texxt-align: center;
     min-height: 100vh;
 
+    background-image: url("img-others/bg.jpg");
+    background-image:
+        linear-gradient(rgba(13, 17, 23, 0.85), rgba(13, 17, 23, 0.85)),
+        url("img-others/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
 }
 
 nav {
@@ -145,4 +154,22 @@ nav li a.active {
     background: linear-gradient(transparent, rgb(0 0 0 / 0.85));
     text-shadow: 0 1px 3px rgb(0 0 0 / 0.9);
     pointer-events: none;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.intro p {
+    max-width: 750px;
+    line-height: 1.6;
+    color: white;
 }
